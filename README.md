@@ -62,3 +62,32 @@
 - `platform/web/public/data/v1/` 和 `platform/web/public/artifacts/` 是站点预计算输出
 - `.local/checks/`、`.local/deliverables/`、`.local/keepalive/`、`.local/loop/` 是隐藏本地状态
 - 这些路径都不属于人工主阅读面
+
+## Common questions
+
+### What does this repository provide?
+It provides the research materials described above, including the documented source, records, and reproduction or verification entry points that are present in this repository.
+
+### How do I reproduce the results?
+Start with the repository-specific commands in the README. Run the listed environment setup first, then the named reproduction, test, or report-generation command.
+
+### Which claims are supported?
+Only results recorded in the README, papers, data records, tests, and certificates in this repository are in scope.
+
+## Related projects and author
+
+- Research portfolio: https://zhouyixiaoxiao.com/research/
+- Author: https://zhouyixiaoxiao.com/
+- GitHub: https://github.com/zhouyi-xiaoxiao
+
+### BibTeX
+
+```bibtex
+@software{zhouyi_valley_k_small,
+  author = {Zhouyi, Xiaoxiao},
+  title = {Valley K-small random-walk first-passage and encounter research platform},
+  year = {2026},
+  url = {https://github.com/zhouyi-xiaoxiao/valley-k-small}
+}
+```
+

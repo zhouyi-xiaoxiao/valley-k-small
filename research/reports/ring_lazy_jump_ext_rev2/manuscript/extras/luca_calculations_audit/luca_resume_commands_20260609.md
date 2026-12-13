@@ -3,7 +3,7 @@
 Working directory:
 
 ```bash
-cd "/Users/ae23069/Library/CloudStorage/OneDrive-UniversityofBristol/Desktop/valley-k-small/research/reports/ring_lazy_jump_ext_rev2/manuscript/extras/luca_calculations_audit"
+cd "research/reports/ring_lazy_jump_ext_rev2/manuscript/extras/luca_calculations_audit"
 ```
 
 ## Outlook thread

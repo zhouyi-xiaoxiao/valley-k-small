@@ -15,7 +15,7 @@
 - 2026-02-10: 为 `reports/grid2d_two_target_double_peak/` 新增英文主报告 `grid2d_two_target_double_peak_en.tex` 并编译 `grid2d_two_target_double_peak_en.pdf`；英文版覆盖当前中文报告的核心推导、主结果、外部 sparse testset 双峰配置（S02/S03）及全箭头附录图。
 - 2026-02-10: 为 `reports/grid2d_two_target_double_peak/` 新增英文方法比较报告 `method_comparison_en.{md,tex,pdf}`，与中文版同场景（C1）对齐，完整覆盖 sparse exact / dense recursion / AW inversion / linear MFPT 的公式、复杂度与实测对比。
 - 2026-02-10: 按用户要求在 `reports/grid2d_two_target_double_peak/` 的外部 sparse testset 结果中仅保留双峰配置（S02 clear double, S03 weak double），并新增两组“详细配置图 + 配置/热图四联图”产物：`figures/sparse_S02_{config_detailed,env_heatmap}.pdf` 与 `figures/sparse_S03_{config_detailed,env_heatmap}.pdf`；中文报告同步重排外部配置章节。
-- 2026-02-10: `reports/grid2d_two_target_double_peak/` 接入外部配置集 `/Users/ae23069/Desktop/sparse_double_peak_testset.json`，新增 11 组 sparse 配置自动批跑（支持 local bias / sticky / barrier / long-range / global bias），并在中文报告中加入“外部 Sparse Testset 配置补充”章节、配置统计表、指标表和总览曲线图。
+- 2026-02-10: `reports/grid2d_two_target_double_peak/` 接入外部配置集 `~/Desktop/sparse_double_peak_testset.json`，新增 11 组 sparse 配置自动批跑（支持 local bias / sticky / barrier / long-range / global bias），并在中文报告中加入“外部 Sparse Testset 配置补充”章节、配置统计表、指标表和总览曲线图。
 - 2026-02-10: `reports/grid2d_two_target_double_peak/` 文末新增“红箭头全分布大图”附录（C1--C4 四张大图），每个偏置格点均绘制红箭头，直接展示局部 bias 的空间分布；同时修复图例色块命令，去除“色块中间黑块”误导。
 - 2026-02-07: 进一步澄清慢通道可视化：在配置图中新增慢通道拐点黑色圆点标记，并在正文明确“米黄色区域整体有偏置、红箭头仅为中心线抽样显示”；重编译 `grid2d_two_target_double_peak_cn.pdf`。
 - 2026-02-07: 修复 `reports/grid2d_two_target_double_peak/` 第 8 页图5/图6显示不完整问题：将两图拆分为单独浮动页并放大版面宽度，同时调整 `fpt_grid/hazard_grid` 导出画布比例与图例布局以提升可读性；重编译中文 PDF（页数由 10 页变为 12 页）。

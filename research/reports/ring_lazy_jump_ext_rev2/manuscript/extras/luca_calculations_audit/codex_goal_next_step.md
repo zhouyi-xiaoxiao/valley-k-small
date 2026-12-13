@@ -3,7 +3,7 @@
 Objective:
 
 Finalize the Luca `Calculations.tex` audit packet inside
-`/Users/ae23069/Library/CloudStorage/OneDrive-UniversityofBristol/Desktop/valley-k-small/research/reports/ring_lazy_jump_ext_rev2/manuscript/extras/luca_calculations_audit/`.
+`research/reports/ring_lazy_jump_ext_rev2/manuscript/extras/luca_calculations_audit/`.
 
 Requirements:
 

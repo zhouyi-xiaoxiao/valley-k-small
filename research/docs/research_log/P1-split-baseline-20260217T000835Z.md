@@ -208,25 +208,25 @@ options:
 ### reports/grid2d_reflecting_bimodality/code/reflecting_bimodality_pipeline.py --help
 
 ```text
-/opt/homebrew/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python: can't open file '/Users/ae23069/Library/CloudStorage/OneDrive-UniversityofBristol/Desktop/valley-k-small/reports/grid2d_reflecting_bimodality/code/reflecting_bimodality_pipeline.py --help': [Errno 2] No such file or directory
+/opt/homebrew/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python: can't open file 'reports/grid2d_reflecting_bimodality/code/reflecting_bimodality_pipeline.py --help': [Errno 2] No such file or directory
 ```
 
 ### reports/grid2d_blackboard_bimodality/code/blackboard_bimodality_pipeline.py --help
 
 ```text
-/opt/homebrew/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python: can't open file '/Users/ae23069/Library/CloudStorage/OneDrive-UniversityofBristol/Desktop/valley-k-small/reports/grid2d_blackboard_bimodality/code/blackboard_bimodality_pipeline.py --help': [Errno 2] No such file or directory
+/opt/homebrew/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python: can't open file 'reports/grid2d_blackboard_bimodality/code/blackboard_bimodality_pipeline.py --help': [Errno 2] No such file or directory
 ```
 
 ### reports/grid2d_blackboard_bimodality/code/z_scan.py --help
 
 ```text
-/opt/homebrew/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python: can't open file '/Users/ae23069/Library/CloudStorage/OneDrive-UniversityofBristol/Desktop/valley-k-small/reports/grid2d_blackboard_bimodality/code/z_scan.py --help': [Errno 2] No such file or directory
+/opt/homebrew/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python: can't open file 'reports/grid2d_blackboard_bimodality/code/z_scan.py --help': [Errno 2] No such file or directory
 ```
 
 ### reports/grid2d_blackboard_bimodality/code/screenshot_scan.py --help
 
 ```text
-/opt/homebrew/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python: can't open file '/Users/ae23069/Library/CloudStorage/OneDrive-UniversityofBristol/Desktop/valley-k-small/reports/grid2d_blackboard_bimodality/code/screenshot_scan.py --help': [Errno 2] No such file or directory
+/opt/homebrew/Cellar/python@3.12/3.12.12_2/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python: can't open file 'reports/grid2d_blackboard_bimodality/code/screenshot_scan.py --help': [Errno 2] No such file or directory
 ```
 
 ## Key latest outputs snapshot (filename-level)

@@ -3370,3 +3370,34 @@ span.katex {
     font-size: 0.86em;
   }
 }
+
+
+/* Wave 2 flagship polish */
+:root {
+  --bg: #F5F4F0;
+  --card: #FBFAF7;
+  --line: #D9D5CC;
+}
+html, body {
+  overflow-x: hidden;
+}
+body {
+  background: #F5F4F0;
+}
+h1 {
+  font-family: "IBM Plex Serif", Charter, Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+.arrival-figure {
+  background: #FBFAF7;
+  border: 1px solid #D9D5CC;
+}
+.arrival-tick {
+  font-size: 12px;
+}
+@media (max-width: 700px) {
+  .nav { max-width: 100%; overflow-x: hidden; }
+  .nav > a { font-size: 0.75rem; }
+  .arrival-tick { font-size: 12px; }
+}

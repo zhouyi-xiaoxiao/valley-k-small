@@ -63,22 +63,28 @@
 - `.local/checks/`、`.local/deliverables/`、`.local/keepalive/`、`.local/loop/` 是隐藏本地状态
 - 这些路径都不属于人工主阅读面
 
-## Common questions
 
-### What does this repository provide?
-It provides the research materials described above, including the documented source, records, and reproduction or verification entry points that are present in this repository.
 
-### How do I reproduce the results?
-Start with the repository-specific commands in the README. Run the listed environment setup first, then the named reproduction, test, or report-generation command.
+## Frequently asked questions
 
-### Which claims are supported?
-Only results recorded in the README, papers, data records, tests, and certificates in this repository are in scope.
+### What is the canonical layout?
+The repository keeps human-facing research material under `research/`, platform documentation and tools under `platform/`, Python packages under `packages/`, and tests under `tests/`.
 
-## Related projects and author
+### How are agent handoffs produced?
+Run `python3 scripts/reportctl.py agent-sync` or `agent-pack`; generated views are written under `.local/deliverables/agent_pack/v1`.
 
-- Research portfolio: https://zhouyixiaoxiao.com/research/
-- Author: https://zhouyixiaoxiao.com/
-- GitHub: https://github.com/zhouyi-xiaoxiao
+### Which commands validate the repository?
+The documented checks include `validate-registry`, `validate-archives`, `check-docs-paths`, and `doctor`, all exposed through `scripts/reportctl.py`.
+
+### Where are runtime artifacts kept?
+Precomputed web outputs are under `platform/web/public/`, while checks, deliverables, keepalive, and loop state remain under `.local/`.
+
+## Related repositories & author
+
+- [Master dissertation](https://github.com/zhouyi-xiaoxiao/master-dissertation), the companion first-passage-time research article
+- [Delayed first-passage peak](https://github.com/zhouyi-xiaoxiao/delayed-first-passage-peak)
+- [Prescribed reaction-time modes](https://github.com/zhouyi-xiaoxiao/prescribed-reaction-time-modes)
+- [Zhouyi Xiaoxiao](https://zhouyixiaoxiao.com/)
 
 ### BibTeX
 
@@ -90,4 +96,3 @@ Only results recorded in the README, papers, data records, tests, and certificat
   url = {https://github.com/zhouyi-xiaoxiao/valley-k-small}
 }
 ```
-

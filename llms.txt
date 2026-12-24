@@ -1,22 +1,22 @@
-# Valley K-small random-walk first-passage and encounter research platform
+# Valley-K Small: first-passage times of random walks on lattices
 
-> Random-walk first-passage and encounter research with canonical reports, registries, and reproducible report tooling.
+> Reports, code and data on how long a random walker takes to reach a target for the first time, and on when that time has two peaks instead of one.
 
-## Scope
+If a walker has two routes of very different length to a target, such as a one-way shortcut that a few walkers find and a long way round that the others take, arrivals come in two waves. The reports work out when this gives a second peak in the first-passage-time distribution, on rings and on two-dimensional lattices, with one or two targets and for two walkers that meet. They are working research reports and have not been peer reviewed.
 
-Random-walk first-passage and encounter research with canonical reports, registries, and reproducible report tooling. The repository README and its linked records are the authoritative source for equations, assumptions, results, and limitations.
+## Read
 
-## Navigation
+- [Website](https://zhouyi-xiaoxiao.github.io/valley-k-small/): all 19 written reports with formulas, figures (in all but one) and PDFs, in English and [Chinese](https://zhouyi-xiaoxiao.github.io/valley-k-small/cn/)
+- [The mechanism on a ring](https://zhouyi-xiaoxiao.github.io/valley-k-small/reports/ring_lazy_jump/): one directed shortcut on a ring of 100 sites, ending next to the target
+- [Which routes make each peak](https://zhouyi-xiaoxiao.github.io/valley-k-small/reports/ring_lazy_jump_ext_rev2/): simulated walkers sorted by route
+- [Two dimensions](https://zhouyi-xiaoxiao.github.io/valley-k-small/reports/grid2d_bimodality/): walkers with a drift; three layouts with two peaks and one without
 
-- README: https://github.com/zhouyi-xiaoxiao/valley-k-small#readme
-- Source tree: https://github.com/zhouyi-xiaoxiao/valley-k-small/tree/main
-- Research portfolio: https://zhouyixiaoxiao.com/research/
-- Author: https://zhouyixiaoxiao.com/
+## Re-run and cite
 
-## Reproduction
+- [README](https://github.com/zhouyi-xiaoxiao/valley-k-small#readme): how to re-run one of the reports
+- [Report folders](https://github.com/zhouyi-xiaoxiao/valley-k-small/tree/main/research/reports): code, data, figures and manuscripts
+- [CITATION.cff](https://github.com/zhouyi-xiaoxiao/valley-k-small/blob/main/CITATION.cff): how to cite the repository
 
-Use the commands documented in README.md and the repository's reproduction or test scripts. Do not infer results from filenames alone. Key entry points include the README, `code/`, `scripts/`, `tests/`, `research/`, `formal/`, or `site/` directories when present.
+## Author
 
-## Citation
-
-Use CITATION.cff for the repository citation and cite the associated article or dissertation named in README.md.
+- [Xiaoxiao Zhouyi](https://zhouyixiaoxiao.com/), University of Bristol

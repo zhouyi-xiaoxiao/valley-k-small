@@ -20,7 +20,7 @@ position.
 ## Read these in order
 
 1. **`AGENTS.md`** — the repo contract. Mandatory upkeep, validation, cleanup, conventions. Authoritative.
-2. **`README.md`** (Chinese) — canonical layout: `research/`, `platform/`, `packages/vkcore/`, `scripts/`, `tests/`.
+2. **`README.md`** (English, then Chinese) — what the reports are about, how to re-run one, and the canonical layout: `research/`, `platform/`, `packages/vkcore/`, `scripts/`, `tests/`.
 3. **`platform/skills/valley-k-small-continuation/SKILL.md`** — operational playbook with workflow router and reference docs (`core-checklist.md`, `report-map.md`, `research-conventions.md`).
 4. **`scripts/README.md`** — public CLI surface (29 `reportctl.py` subcommands + `ka` keepalive).
 
@@ -126,4 +126,4 @@ Health check: `python3 scripts/reportctl.py doctor`.
 
 - Python: 4-space indent, type hints preferred, `snake_case` functions/vars, `CamelCase` classes.
 - Keep generated outputs deterministic where practical.
-- Bilingual: Chinese for research narrative + root README; English for `AGENTS.md` and this file.
+- Bilingual: Chinese for research narrative; English first, then Chinese, in the root README; English for `AGENTS.md` and this file.

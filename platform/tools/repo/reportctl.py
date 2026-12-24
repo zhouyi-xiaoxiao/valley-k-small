@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import py_compile
 import subprocess
 import sys
@@ -105,6 +106,14 @@ def cmd_resolve(report_token: str) -> int:
     return 0
 
 
+def _report_env() -> dict[str, str]:
+    """Environment for report scripts, with the shared vkcore package importable."""
+    paths = [str(REPO_ROOT / "packages" / "vkcore" / "src")]
+    if os.environ.get("PYTHONPATH"):
+        paths.append(os.environ["PYTHONPATH"])
+    return {**os.environ, "PYTHONPATH": os.pathsep.join(paths)}
+
+
 def cmd_run(report_token: str, command: Sequence[str]) -> int:
     try:
         item = resolve_report(report_token, load_registry())
@@ -121,7 +130,7 @@ def cmd_run(report_token: str, command: Sequence[str]) -> int:
         print(f"Main TeX: {', '.join(item.get('main_tex', []))}")
         print(f"Entry scripts: {', '.join(item.get('entry_scripts', [])) or '-'}")
         return 0
-    proc = subprocess.run(cmd, cwd=report_dir)
+    proc = subprocess.run(cmd, cwd=report_dir, env=_report_env())
     return int(proc.returncode)
 
 

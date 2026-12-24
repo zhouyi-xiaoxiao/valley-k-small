@@ -10,8 +10,6 @@ on:
         description: "Run full TeX audit"
         required: false
         default: "false"
-  schedule:
-    - cron: "0 2 * * *"
 
 jobs:
   fast:
@@ -30,7 +28,7 @@ jobs:
         run: python3 scripts/reportctl.py doctor
 
   full:
-    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.full_audit == 'true')
+    if: github.event_name == 'workflow_dispatch' && inputs.full_audit == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

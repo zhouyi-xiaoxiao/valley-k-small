@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -40,3 +41,10 @@ def test_generated_dirs_are_allowed_but_lookalikes_are_not(tmp_path: Path) -> No
         "platform/web/public/artifacts2/a.png",
         "platform/web/src/not_there.tsx",
     ]
+
+
+def test_readme_relative_links_exist() -> None:
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    targets = [t for t in re.findall(r"\]\(([^)\s]+)\)", text) if "://" not in t and t[0] != "#"]
+    assert targets
+    assert [t for t in targets if not (ROOT / t).exists()] == []

@@ -31,7 +31,7 @@ research/reports/<report_id>/
 
 ## Active Report IDs
 
-The list below is the **canonical order** — `report_registry.yaml`, `RESEARCH_SUMMARY.md` AUTO-INDEX, and downstream consumers all follow it (Ring → Grid2D → Cross → Final).
+The list below is the **canonical order** — `report_registry.yaml`, `RESEARCH_SUMMARY.md` AUTO-INDEX, and downstream consumers all follow it (Ring → Grid2D → Cross → Final → One-target).
 
 ### Ring series
 
@@ -63,13 +63,16 @@ The list below is the **canonical order** — `report_registry.yaml`, `RESEARCH_
 
 - `final_multitimescale_fpt_encounter`
 
+### One-target series
+
+- `grid2d_one_target_valley_peak_budget`
+
 ## WIP Scaffold Report IDs
 
 Scope defined, no manuscript yet (registered with `status: wip` in `report_registry.yaml`). Promote to `status: active` when the first `.tex` lands.
 
 - `grid2d_one_target_base` — mother report for the one_target sub-series
 - `grid2d_one_target_exit_timing`
-- `grid2d_one_target_valley_peak_budget`
 - `grid2d_one_target_window_measures`
 - `grid2d_one_two_target_gating`
 - `exact_recursion_method_guide`

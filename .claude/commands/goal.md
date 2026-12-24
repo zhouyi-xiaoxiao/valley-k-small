@@ -40,7 +40,7 @@ and the other is brought into line (or flagged if that isn't safe to automate).
 |---|---|---|
 | Repo contract, math/boundary/plotting/testing guardrails | `AGENTS.md` | `CLAUDE.md` keeps a **load-bearing copy** for Claude cold-start — keep it but it must stay *in sync* with AGENTS.md, never diverge |
 | AI cold-start router | `CLAUDE.md` | — |
-| Human layout + entry points (zh) | `README.md` | — |
+| Human layout + entry points (en, then zh) | `README.md` | — |
 | Machine report registry | `research/reports/report_registry.yaml` | `report-map.md` is a human view; index READMEs + AUTO-INDEX derive from it |
 | Repo brief / overview | `research/docs/RESEARCH_SUMMARY.md` (auto-generated) | regenerate via `reportctl.py summary`; **never hand-edit** the `AUTO-INDEX` block |
 | Human report inventory | `research/reports/README.md` + `research/docs/README.md` | must list exactly the registry's reports |
@@ -121,7 +121,7 @@ A failure here that implies **scientific/data breakage** → stop and surface, d
 The harness validates code, TeX, registry, and referenced paths — but **not** whether the
 prose governance docs agree with reality and with each other. Check each, record findings:
 
-1. **README layout vs reality.** Parse the fenced layout tree in `README.md`; for every directory it
+1. **README layout vs reality.** Read the "What is where" table in `README.md`; for every directory it
    lists, verify it exists on disk, and for every real top-level dir, verify it's represented.
    *(Known seed: `README.md` once listed `platform/agent/`, which does not exist — `platform/` is
    `web schemas skills tools`. Verify and fix any such stale entry.)*

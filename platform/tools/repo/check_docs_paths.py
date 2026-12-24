@@ -23,9 +23,12 @@ DEFAULT_FILES = (
     "scripts/README.md",
 )
 
-GENERATED_PATH_PREFIXES = (
-    "platform/web/public/data/v1/",
-    "platform/web/public/artifacts/",
+# Directories that an install or a site build fills. Git ignores what is generated
+# there, so a fresh clone may lack it and docs may still name it.
+GENERATED_DIRS = (
+    "platform/web/node_modules",
+    "platform/web/public/artifacts",
+    "platform/web/public/data/v1",
 )
 
 
@@ -41,6 +44,10 @@ def _normalize_token(token: str) -> str:
     return token.strip().rstrip(".,;:)")
 
 
+def _is_generated(token: str) -> bool:
+    return any(f"{token}/".startswith(f"{base}/") for base in GENERATED_DIRS)
+
+
 def _scan_file(path: Path, *, root: Path) -> dict[str, Any]:
     text = path.read_text(encoding="utf-8", errors="ignore")
     rel = path.relative_to(root).as_posix()
@@ -51,7 +58,7 @@ def _scan_file(path: Path, *, root: Path) -> dict[str, Any]:
         token = _normalize_token(match.group(1))
         if _is_placeholder(token):
             continue
-        if token.startswith(GENERATED_PATH_PREFIXES):
+        if _is_generated(token):
             continue
         if not (root / token).exists():
             broken_paths.append(token)

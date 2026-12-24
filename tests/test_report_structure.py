@@ -14,7 +14,9 @@ from report_registry import load_registry  # noqa: E402
 ALLOWED_ROOT_FILES = {
     "README.md",
     "AGENTS.md",
+    "CITATION.cff",
     "CLAUDE.md",
+    "llms.txt",
     "pyproject.toml",
     "requirements.txt",
     "uv.lock",

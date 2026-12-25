@@ -18,7 +18,7 @@ The reports here work out when that happens, first on rings and then on two-dime
 
 ## Re-run one of them
 
-On macOS or Linux, with Python 3.12:
+On macOS, with Python 3.12 (the repository checks also run on Linux):
 
 ```bash
 git clone https://github.com/zhouyi-xiaoxiao/valley-k-small
@@ -103,7 +103,7 @@ GitHub's "Cite this repository" button reads [CITATION.cff](CITATION.cff). In Bi
 
 ### 重跑一份
 
-macOS 或 Linux，Python 3.12：
+macOS，Python 3.12（仓库的自动检查也在 Linux 上跑）：
 
 ```bash
 git clone https://github.com/zhouyi-xiaoxiao/valley-k-small
